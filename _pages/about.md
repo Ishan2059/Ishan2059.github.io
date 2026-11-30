@@ -11,8 +11,6 @@ I'm Ishan Mishra, a UX designer from Kathmandu, Nepal. For the past two years I'
 
 Across this work, I kept running into questions that design alone couldn't answer. When should people rely on AI advice, and when should they push back? How do people in places like Nepal, with limited resources and different levels of digital skill, use technology to look after their health and wellbeing? How do you design alerts and dashboards that people act on correctly when they are under pressure?
 
-I'm applying to PhD and research MS programs in HCI and Human Factors for Fall 2027 to study these questions with rigor.
-
 Research interests
 ------
 
