@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-{% assign cv_pdf = site.static_files | where: "path", "/files/Ishan_Mishra_CV.pdf" | first %}{% if cv_pdf %}[Download CV (PDF)]({{ base_path }}/files/Ishan_Mishra_CV.pdf){% endif %}
+{% assign cv_pdf = site.static_files | where: "path", "/files/Ishan_Mishra_CV.pdf" | first %}{% if cv_pdf %}[Download CV (PDF)]({{ base_path }}/files/Ishan_Mishra_CV.pdf?v={{ cv_pdf.modified_time | date: "%s" }}){% endif %}
 
 Research interests
 ======
