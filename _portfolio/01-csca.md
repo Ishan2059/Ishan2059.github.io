@@ -23,8 +23,6 @@ The brief from the stakeholder was one sentence: *"I want to create a platform w
 
 I mapped the full student journey, from exploring courses on the public website, to learning and practising after login, to booking the exam. I then designed the admin CMS around the same content structure, so what the team manages matches what students see.
 
-I did not test the design with students. The brief and the journey map were my only evidence, and that gap is one of the reasons I want research training.
-
 ## Key decisions and why
 
 1. **I chose a dashboard that tells students what to study today over an open course catalogue**, because students preparing for a high-stakes exam need a starting point. The dashboard shows suggested lessons, daily challenges and progress.
