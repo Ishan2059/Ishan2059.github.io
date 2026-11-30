@@ -1,6 +1,6 @@
 ---
 title: "Cube Crush: Web puzzle game, built solo"
-excerpt: "Can I take an idea all the way to working software people can use, not just a mockup?"
+excerpt: "People looking to pass a few minutes needed a fun, simple game they could start right away in a browser, with no downloads or sign-ups."
 collection: portfolio
 order: 6
 permalink: /projects/cube-crush/
@@ -8,7 +8,7 @@ permalink: /projects/cube-crush/
 
 ## The problem
 
-Designers often hand off mockups and never see how their decisions hold up in working code, so I wanted to test whether I could take a browser game from idea to a product people can play.
+People looking for a quick way to pass a few minutes need a game they can start right away and enjoy in short sessions, without downloads, sign-ups or long tutorials, so I set out to build a fun, simple browser game that anyone can pick up and play.
 
 ## What made it hard
 
