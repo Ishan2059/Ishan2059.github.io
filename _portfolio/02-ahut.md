@@ -26,7 +26,7 @@ The brief: *"Help international students find the right programme, understand th
 3. **Design system.** AHUT's navy and gold palette, Instrument Sans and Manrope, with shared buttons, fields and navigation patterns.
 4. **UI.** Course cards, fee breakdowns and campus imagery, designed for desktop and mobile.
 
-I did not test the design with actual applicants. That gap is why my [featured study](/research/) tests websites like this one with Nepali students applying abroad.
+I did not test the design with actual applicants.
 
 ![Student journey: explore programmes, compare fees and requirements, then prepare an application](/images/projects/ahut-journey.jpg)
 *The student journey I designed around: choose first, then check costs, then apply.*

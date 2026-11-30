@@ -20,8 +20,6 @@ Research experience
 ======
 * **Product Designer, Contra Labs**, 2026
   * Evaluate product designs and contribute to design research: how clearly interfaces communicate, how information is organised, and how easily people can find their next step.
-* **Usability study: Nepali students on international university websites**, in progress (write-up December 2026)
-  * Think-aloud sessions with students in Nepal preparing to apply abroad. See [Research]({{ base_path }}/research/).
 
 Professional experience
 ======

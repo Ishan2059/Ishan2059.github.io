@@ -27,8 +27,3 @@ Education
 
 **B.Sc. Computer Science and Information Technology**, AIMS College (Tribhuvan University), Kathmandu, Nepal, 2024.
 Coursework: Data Structures, Algorithms, Database Management Systems, Software Engineering, Computer Networks, Operating Systems.
-
-Currently
-------
-
-Running a usability study with Nepali students applying abroad. Write-up coming December 2026.
