@@ -20,8 +20,6 @@ Research interests
 2. **Designing for the Global South.** How first-generation and international applicants from countries like Nepal navigate digital systems built in and for other contexts.
 3. **Usability of complex systems for non-experts.** Dashboards, CMSs and admin tools used by people without technical training.
 
-The specific questions I want to study are on the [Research](/research/) page. Each one came out of a project on the [Projects](/projects/) page.
-
 Education
 ------
 

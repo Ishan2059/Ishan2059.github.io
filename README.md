@@ -9,7 +9,6 @@ What's left to fill is in [TODO.md](TODO.md).
 | Page | File |
 |------|------|
 | About (home) | `_pages/about.md` |
-| Research | `_pages/research.md` |
 | Projects list | `_pages/portfolio.html` |
 | Each project | `_portfolio/0N-name.md` (sorted by `order:` in the front matter) |
 | CV | `_pages/cv.md` |
