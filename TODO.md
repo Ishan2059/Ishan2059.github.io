@@ -4,7 +4,6 @@ Everything left to fill before sending the site to professors. Only add real fac
 
 ## Site-wide
 
-- [ ] Replace `images/profile.jpg` with a real photo (square, at least 400×400). It currently shows the illustrated avatar from ishanmishra.com.np.
 - [ ] Add `files/Ishan_Mishra_CV.pdf`. The "Download CV (PDF)" link on the CV page appears by itself once the file exists.
 
 ## Research (`_pages/research.md`)
