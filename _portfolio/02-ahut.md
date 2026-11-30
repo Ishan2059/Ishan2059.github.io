@@ -15,7 +15,6 @@ International students considering AHUT, an engineering university in Ma'anshan,
 - **The users are abroad.** Applicants can't visit the campus or walk into an admissions office. The website is often their main source of information.
 - **Choosing a university abroad also means planning a move.** Costs, entry requirements and daily life matter as much as the programme itself.
 - **Lots of content with different jobs.** Course details, fees, scholarships, documents and campus life all compete for attention.
-- **No access to real applicants.** I could not test the design with prospective students during the project.
 
 ## What I did to understand it
 
@@ -25,8 +24,6 @@ The brief: *"Help international students find the right programme, understand th
 2. **UX.** I grouped pages around what students need to know: what to study, what it costs, how to apply and what life there is like. Result: a sitemap built around student tasks.
 3. **Design system.** AHUT's navy and gold palette, Instrument Sans and Manrope, with shared buttons, fields and navigation patterns.
 4. **UI.** Course cards, fee breakdowns and campus imagery, designed for desktop and mobile.
-
-I did not test the design with actual applicants.
 
 ![Student journey: explore programmes, compare fees and requirements, then prepare an application](/images/projects/ahut-journey.jpg)
 *The student journey I designed around: choose first, then check costs, then apply.*

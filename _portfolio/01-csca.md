@@ -15,7 +15,6 @@ Students preparing for the CSCA, the entrance exam for universities in China, ha
 - **Two very different users.** Students needed a study tool. The team running the platform needed an admin CMS to manage courses and content. Both had to work from the same content.
 - **A long journey.** The product had to cover a student's first visit before signing up, daily study after logging in, and booking the exam.
 - **Students don't know what they don't know.** A student starting preparation can't judge which topic to study next. The product had to guide them without taking away their sense of control.
-- **No user research.** I designed from the stakeholder's brief, not from sessions with students.
 
 ## What I did to understand it
 

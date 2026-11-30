@@ -15,7 +15,6 @@ People applying to universities, and the people helping them, have to manage man
 - **Many surfaces at once.** I designed websites, portals, dashboards and landing pages across education, AI and document management. They had to feel like one product.
 - **No design system to start from.** I had to build one from the ground up while designing the screens that used it.
 - **AI in a high-stakes decision.** Where to apply shapes an applicant's future. An AI suggestion has to be clear enough to judge, not just to accept.
-- **Confidential work.** Most of this work is not public, so this page describes the problems and decisions rather than the screens.
 
 ## What I did to understand it
 

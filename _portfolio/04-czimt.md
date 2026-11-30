@@ -18,7 +18,7 @@ Applicants abroad considering CZIMT, a public vocational college in Changzhou, C
 
 ## What I did to understand it
 
-I reviewed vocational college websites for how they explain courses, admissions and campus life, and collected references that make technical subjects feel approachable. From that I built a content checklist and a sitemap organised around three student tasks: programmes, admissions and campus life. I did not test the design with applicants.
+I reviewed vocational college websites for how they explain courses, admissions and campus life, and collected references that make technical subjects feel approachable. From that I built a content checklist and a sitemap organised around three student tasks: programmes, admissions and campus life.
 
 ## Key decisions and why
 

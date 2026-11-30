@@ -18,7 +18,7 @@ Visitors to the website of Lumino Technology, a software company in Pokhara, Nep
 
 ## What I did to understand it
 
-The client's brief was to make the site feel premium and consistent, and to help more visitors get in touch. I studied five successful websites in Lumino's field, comparing their structure, feel and enquiry flow, and gathered the strongest references into a moodboard. I then mapped the pages visitors need (Home, Services and Contact) and the sections each page needs. I did not test the design with visitors.
+The client's brief was to make the site feel premium and consistent, and to help more visitors get in touch. I studied five successful websites in Lumino's field, comparing their structure, feel and enquiry flow, and gathered the strongest references into a moodboard. I then mapped the pages visitors need (Home, Services and Contact) and the sections each page needs.
 
 ![Page plan: Home, Services and Contact](/images/projects/lumino-pageplan.jpg)
 *The page plan: each page explains a service, shows relevant work and ends with a next step.*

@@ -18,7 +18,7 @@ Designers often hand off mockups and never see how their decisions hold up in wo
 
 ## What I did to understand it
 
-I built it in stages and checked my work with automated tests: tests for scoring and validation, and browser tests on desktop and mobile layouts. I have not run formal playtests with users.
+I built it in stages and checked my work with automated tests: tests for scoring and validation, and browser tests on desktop and mobile layouts.
 
 ## Key decisions and why
 
