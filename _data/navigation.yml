@@ -1,0 +1,17 @@
+# Top navigation, in order. "About" is the home page.
+
+main:
+  - title: "About"
+    url: /
+
+  - title: "Research"
+    url: /research/
+
+  - title: "Projects"
+    url: /projects/
+
+  - title: "CV"
+    url: /cv/
+
+  - title: "Writing"
+    url: /writing/
