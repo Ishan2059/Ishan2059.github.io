@@ -7,34 +7,25 @@ author_profile: true
 Featured study
 ------
 
-### [TODO: study title, e.g., "Where do Nepali students get lost? A usability study of international university websites"]
+### Where do Nepali students get lost on international university websites?
 
-*In progress. Write-up coming December 2026.*
+*In progress. Results and full write-up: December 2026.*
 
-This study tests the kind of international student website I designed for [AHUT](/projects/ahut/) with the people it was built for: students in Nepal applying to universities abroad.
+I designed international student websites, like [AHUT](/projects/ahut/) and [CZIMT](/projects/czimt/), without ever testing them with the people they were built for. This study tests websites like these with students in Nepal who are preparing to apply abroad.
 
 #### Research question
-[TODO: State the one question the study answers, e.g., which tasks Nepali applicants fail on international university websites, and why.]
+Which tasks do Nepali applicants fail on international university websites (finding a programme, working out the full cost, understanding how to apply), and why?
 
 #### Participants
-[TODO: Who took part, how many, how they were recruited, and what they had in common (e.g., planning to apply abroad, first-generation applicants). Use real counts only.]
+Students in Nepal who are preparing to apply to universities abroad.
 
 #### Method
-[TODO: Describe the protocol: think-aloud tasks, task success, time on task, SUS questionnaire, short interview. Name the websites tested and the tasks given.]
+Think-aloud usability sessions built around realistic applicant tasks, measured by task success and time on task, followed by the System Usability Scale (SUS) questionnaire and a short interview.
 
-#### Findings
-[TODO: 3–5 findings, each backed by the data (task success rates, SUS scores, recurring quotes from participants).]
+#### Findings, design implications and limitations
+These will be published with the write-up in December 2026.
 
-#### Design implications
-[TODO: What universities should change on their international pages, tied to each finding.]
-
-#### Limitations
-[TODO: Sample size, recruitment bias, lab vs. real setting, websites chosen, single researcher coding the data.]
-
-#### What I'd study next
-[TODO: 1–2 follow-up research questions the findings raised.]
-
-{% assign study_pdf = site.static_files | where: "path", "/files/usability-study.pdf" | first %}{% if study_pdf %}[Full write-up (PDF)]({{ site.baseurl }}/files/usability-study.pdf){% else %}Full write-up (PDF): coming December 2026.{% endif %}
+{% assign study_pdf = site.static_files | where: "path", "/files/usability-study.pdf" | first %}{% if study_pdf %}[Full write-up (PDF)]({{ site.baseurl }}/files/usability-study.pdf){% endif %}
 
 Open questions I want to study
 ------
@@ -54,4 +45,4 @@ Each question below came from a problem I ran into while designing. The linked p
 ### 3. Usability of complex systems for non-experts
 
 - **What errors do non-technical staff make when managing course content in an admin CMS, and which interface patterns prevent them?** *Raised by the admin CMS in [CSCA.AI](/projects/csca/).*
-- **When a first-time visitor scans an organization's website, how quickly can they tell what it does and where to go, and how does navigation structure change that?** *Raised by [Lumino Technology](/projects/lumino/).*
+- **When a first-time visitor scans an organisation's website, how quickly can they tell what it does and where to go, and how does navigation structure change that?** *Raised by [Lumino Technology](/projects/lumino/).*

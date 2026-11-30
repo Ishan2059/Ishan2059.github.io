@@ -1,6 +1,6 @@
 ---
 title: "WiseAdmit: AI-supported admissions and document management"
-excerpt: "Applicants and the staff who support them deal with many documents and choices across websites, portals and dashboards, and they need to know when to rely on AI suggestions."
+excerpt: "Applicants and the staff who support them deal with many documents and decisions across websites, portals and dashboards, and they need to understand AI suggestions well enough to judge them."
 collection: portfolio
 order: 3
 permalink: /projects/wiseadmit/
@@ -13,27 +13,25 @@ People applying to universities, and the people helping them, have to manage man
 ## What made it hard
 
 - **Many surfaces at once.** I designed websites, portals, dashboards and landing pages across education, AI and document management. They had to feel like one product.
-- **No design system to start from.** I had to build one from scratch while designing the screens that used it.
-- **AI in a high-stakes decision.** Where to apply shapes an applicant's future. An AI suggestion must be clear enough to judge, not just to accept.
-- [TODO: other constraints, e.g., timeline, team size, user groups. Do not include confidential details.]
+- **No design system to start from.** I had to build one from the ground up while designing the screens that used it.
+- **AI in a high-stakes decision.** Where to apply shapes an applicant's future. An AI suggestion has to be clear enough to judge, not just to accept.
+- **Confidential work.** Most of this work is not public, so this page describes the problems and decisions rather than the screens.
 
 ## What I did to understand it
 
-I owned the design end to end: UX research, user flows, wireframes, prototypes and high-fidelity UI.
+I owned the design end to end: UX research, user flows, wireframes, prototypes and high-fidelity UI. I mapped user flows before designing screens, because document-heavy tasks fail when a single step is missing.
 
-[TODO: add evidence: what the UX research involved (e.g., stakeholder interviews, competitor review, user flows mapped), and with whom. If no users were tested, say so.]
+One public example of this work is the [CZIMT international student website](/projects/czimt/), which runs on WiseAdmit's platform.
 
 ## Key decisions and why
 
-1. **I chose to build a shared design system from scratch over designing each surface on its own**, because the website, portals and dashboards serve the same people, and inconsistent patterns would make each tool harder to learn.
+1. **I chose to build one shared design system over designing each surface on its own**, because the websites, portals and dashboards serve the same people, and inconsistent patterns would make each tool harder to learn.
 2. **I chose to map user flows before wireframing over going straight to screens**, because document management involves many steps, and missing one breaks the whole task.
-3. [TODO: one decision about how AI suggestions are shown to users, written as "I chose X over Y because Z." Use only what you can share.]
-
-<!-- TODO: up to 4 images, only if allowed under confidentiality. Each caption must say what problem it shows. -->
+3. **I chose reusable page patterns for university websites over a custom design for each university**, because applicants comparing several universities can then find programmes, fees and application steps in the same place every time.
 
 ## Outcome
 
-I delivered designs across websites, portals, dashboards and landing pages, and a design system that ties them together. [TODO: add evidence: what shipped and any real results you can share.]
+I delivered designs across websites, portals, dashboards and landing pages, and the design system that gives the WiseAdmit products a consistent foundation.
 
 ## What I'd study next
 
@@ -43,5 +41,3 @@ I delivered designs across websites, portals, dashboards and landing pages, and 
 ---
 
 **Role:** Product & Web Designer · **Dates:** Aug 2026 – Nov 2026 · **Scope:** websites, portals, dashboards, landing pages, design system
-
-*Some details are left out because the work is confidential.*

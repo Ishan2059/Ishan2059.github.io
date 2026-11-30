@@ -1,6 +1,6 @@
 ---
 title: "Lumino Technology: Services website"
-excerpt: "Visitors to a technology company's website could not tell what the company does or where to go next."
+excerpt: "Visitors to a software company's website could not tell what the company does or where to go next."
 collection: portfolio
 order: 5
 permalink: /projects/lumino/
@@ -8,7 +8,7 @@ permalink: /projects/lumino/
 
 ## The problem
 
-Visitors to Lumino Technology's website could not tell what the company does or where to go next, so people who might need its services left without understanding them.
+Visitors to the website of Lumino Technology, a software company in Pokhara, Nepal, could not easily tell what services it offers or where to go next, so people who needed websites, apps or custom software left without understanding what it could do for them.
 
 ## What made it hard
 
@@ -18,22 +18,31 @@ Visitors to Lumino Technology's website could not tell what the company does or 
 
 ## What I did to understand it
 
-[TODO: add evidence: how you found out visitors were confused (stakeholder input, review of the old site, analytics, comparable sites). If no users were tested, say so.]
+The client's brief was to make the site feel premium and consistent, and to help more visitors get in touch. I studied five successful websites in Lumino's field, comparing their structure, feel and enquiry flow, and gathered the strongest references into a moodboard. I then mapped the pages visitors need (Home, Services and Contact) and the sections each page needs. I did not test the design with visitors.
+
+![Page plan: Home, Services and Contact](/images/projects/lumino-pageplan.jpg)
+*The page plan: each page explains a service, shows relevant work and ends with a next step.*
 
 ## Key decisions and why
 
-1. **I chose navigation built around the services over a structure built around company pages**, because visitors arrive with a need, not an interest in the company's org chart.
-2. **I chose a flexible design system over one-off page designs**, because new services and pages could then be added without breaking consistency.
-3. **I chose to hand off a complete Figma design system over separate page mockups**, because developers can build any new page from the same parts.
+1. **I chose to show services and selected work before asking for an enquiry, over leading with a contact form**, because visitors need to understand what the company does before they will get in touch.
+2. **I chose one consistent design system (a blue palette, shared typography, reusable components and Material icons) over one-off page designs**, because consistency builds trust and lets new pages be added without breaking the site.
+3. **I chose to give every page one clear next step over several competing calls to action**, because a visitor who doesn't know where to go next leaves.
+
+![Lumino services and selected work supporting a visitor's decision](/images/projects/lumino-services.jpg)
+*Services and selected work side by side, so visitors can see what Lumino does before deciding to ask.*
+
+![Lumino enquiry form collecting contact information, project needs and budget](/images/projects/lumino-contact.jpg)
+*One enquiry form at the end of the path, instead of several entry points.*
 
 ## Outcome
 
-I redesigned the site so visitors can understand the services clearly and find their way around. I handed off a complete Figma design system to the developers. [TODO: add evidence: launch status, any real feedback or data.]
+I redesigned the full website and wrote a [handover document](https://www.ishanmishra.com.np/Handover_lumino.pdf) with design notes, component guidance and interactions for the developers. The site is live at [luminotechnology.com](https://luminotechnology.com).
 
 ## What I'd study next
 
-- When a first-time visitor scans an organization's website, how quickly can they tell what it does and where to go, and how does navigation structure change that?
+- When a first-time visitor scans an organisation's website, how quickly can they tell what it does and where to go, and how does navigation structure change that?
 
 ---
 
-[Full case study](https://www.ishanmishra.com.np/case-studies/lumino)
+**Role:** UI/UX designer · [Full case study](https://www.ishanmishra.com.np/case-studies/lumino)

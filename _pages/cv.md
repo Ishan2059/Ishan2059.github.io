@@ -18,10 +18,10 @@ Education
 
 Research experience
 ======
-* **Contra Labs**, 2026
-  * Evaluate product designs and contribute to design research focused on clarity and navigation.
-* **Featured usability study**, Dec 2026 (in progress)
-  * Usability study with Nepali students applying to universities abroad. See [Research]({{ base_path }}/research/).
+* **Product Designer, Contra Labs**, 2026
+  * Evaluate product designs and contribute to design research: how clearly interfaces communicate, how information is organised, and how easily people can find their next step.
+* **Usability study: Nepali students on international university websites**, in progress (write-up December 2026)
+  * Think-aloud sessions with students in Nepal preparing to apply abroad. See [Research]({{ base_path }}/research/).
 
 Professional experience
 ======
@@ -35,7 +35,7 @@ Professional experience
 * **Freelance Product Designer**, Sep 2024 – Sep 2025
   * Designed wireframes, prototypes, and dashboards/CMSs so non-technical users could track products and manage content.
 * **Founder & developer**, Cube Crush, 2026
-  * Designed and coded a web puzzle game from idea to live product. [cubecrush.vercel.app](https://cubecrush.vercel.app)
+  * Designed and built a browser game from idea to live product (Next.js, React, TypeScript, Three.js). [cubecrush.vercel.app](https://cubecrush.vercel.app)
 
 Training
 ======
