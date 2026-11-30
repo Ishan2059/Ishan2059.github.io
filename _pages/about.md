@@ -16,9 +16,9 @@ I'm applying to PhD and research MS programs in HCI and Human Factors for Fall 2
 Research interests
 ------
 
-1. **Trust in AI for high-stakes decisions.** How students judge AI guidance on admissions, exams and study choices.
-2. **Designing for the Global South.** How first-generation and international applicants from countries like Nepal navigate digital systems built in and for other contexts.
-3. **Usability of complex systems for non-experts.** Dashboards, CMSs and admin tools used by people without technical training.
+1. **Trust and reliance on AI advice.** When people over-rely on AI, ignore it, or use it well, and how explanations, sources and feedback in the interface help them calibrate that trust. I'm most interested in young people who use AI for decisions about their learning, health and future, such as study plans and university choices.
+2. **Human-centered technology for low-resource communities in the Global South.** How people in countries like Nepal, with different levels of digital literacy, understand and adopt digital tools built in and for other contexts, from university portals to health, learning and AI tools, and how to co-design better ones with those communities.
+3. **Human factors of complex systems for non-experts.** How people without technical training make sense of and act on dashboards, alerts and admin tools, and how interface design can reduce their errors and workload when the stakes are high.
 
 Education
 ------
