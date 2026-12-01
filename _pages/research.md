@@ -18,14 +18,14 @@ These are the questions my design work keeps raising. I want to study them with 
 - How do young people in Nepal use their phones for learning and health information, and what makes them stop trusting an app?
 - How can AI-supported learning tools be co-designed with teachers and students in classrooms with limited resources?
 
-*Where this came from:* [AHUT](/projects/ahut/) and [CZIMT](/projects/czimt/)
+*Where this came from:* [AHUT](/projects/ahut/)
 
-## 3. Human factors of decision support under pressure
+## 3. Human factors of long, high-stakes forms
 
-- How should risk alerts (heat waves, floods, landslides) be designed so households with low digital literacy trust them and act in time?
-- How can trainers and staff without technical training read performance data from dashboards and simulations quickly and correctly?
+- When people fill in a long application in a second language, which mistakes do inline warnings prevent, and which ones do they only push later?
+- After an upload or payment fails partway through, what makes someone trust that their work is saved and carry on rather than start over or give up?
 
-*Where this came from:* [Telehealth and internal tools for global clients](/projects/telehealth-internal-tools/)
+*Where this came from:* [NUAA Student Portal](/projects/nuaa/)
 
 ---
 
