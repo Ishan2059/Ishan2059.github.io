@@ -2,7 +2,7 @@
 title: "NUAA Student Portal: Applying to a university in China from abroad"
 excerpt: "International students applying to an aerospace university in China had to get through a long application full of rules, uploads and a payment, with no one nearby to ask when something went wrong."
 collection: portfolio
-order: 3
+order: 2
 permalink: /projects/nuaa/
 ---
 
