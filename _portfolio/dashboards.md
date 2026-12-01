@@ -18,7 +18,7 @@ Small-business staff with no technical training had to track products and manage
 
 ## What I did to understand it
 
-[TODO: how you learned what users needed, e.g. watched them use the old tool, talked to the owner]
+I mapped the everyday tasks staff had to do, tracking products and updating content, and shaped them into wireframes and prototypes so each flow could be checked before the final designs.
 
 ## Key decisions and why
 
