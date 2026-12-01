@@ -2,7 +2,7 @@
 title: "Cube Crush: Web puzzle game, built solo"
 excerpt: "People looking to pass a few minutes needed a fun, simple game they could start right away in a browser, with no downloads or sign-ups."
 collection: portfolio
-order: 4
+order: 5
 permalink: /projects/cube-crush/
 ---
 

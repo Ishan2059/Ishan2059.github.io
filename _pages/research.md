@@ -25,7 +25,7 @@ These are the questions my design work keeps raising. I want to study them with 
 - How should risk alerts (heat waves, floods, landslides) be designed so households with low digital literacy trust them and act in time?
 - How can trainers and staff without technical training read performance data from dashboards and simulations quickly and correctly?
 
-*Where this came from:* [Dashboards for non-technical users](/projects/dashboards/)
+*Where this came from:* [Telehealth and internal tools for global clients](/projects/telehealth-internal-tools/)
 
 ---
 

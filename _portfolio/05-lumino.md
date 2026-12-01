@@ -2,7 +2,7 @@
 title: "Lumino Technology: Services website"
 excerpt: "Visitors to a software company's website could not tell what the company does or where to go next."
 collection: portfolio
-order: 6
+order: 7
 permalink: /projects/lumino/
 ---
 
