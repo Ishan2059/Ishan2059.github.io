@@ -48,8 +48,7 @@ I delivered three connected products: the public website, the student dashboard 
 
 ## What I'd study next
 
-- How do students decide whether to trust an AI-supported study plan for a high-stakes exam? Which cues (progress data, explanations, the source of the content) raise or lower that trust?
-- Does feedback that signals progress, such as daily challenges and progress tracking, change how much students study, or only how confident they feel?
+- When an AI suggests what to study next, what makes a student trust it, and when does that trust go too far? I'd test this by comparing students' choices with and without explanations of why a lesson was recommended.
 
 ---
 

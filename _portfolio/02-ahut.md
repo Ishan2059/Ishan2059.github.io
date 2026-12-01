@@ -2,7 +2,7 @@
 title: "AHUT: International student website for an engineering university in China"
 excerpt: "International students considering a university in Ma'anshan, China needed to find the right programme, understand the full cost and know how to apply, without ever having visited."
 collection: portfolio
-order: 2
+order: 3
 permalink: /projects/ahut/
 ---
 
@@ -51,8 +51,7 @@ What I learned: choosing a university also means planning a move. Costs, entry r
 
 ## What I'd study next
 
-- Where do applicants from Nepal fail when they use university websites built for other audiences, and which failures come from content rather than layout?
-- When applicants compare universities abroad, how much weight do they give to cost and daily-life information versus programme details?
+- How do applicants from countries like Nepal judge whether a foreign university's information is complete and trustworthy, and where do they turn when it isn't?
 
 ---
 

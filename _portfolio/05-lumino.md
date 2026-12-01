@@ -2,7 +2,7 @@
 title: "Lumino Technology: Services website"
 excerpt: "Visitors to a software company's website could not tell what the company does or where to go next."
 collection: portfolio
-order: 5
+order: 6
 permalink: /projects/lumino/
 ---
 
@@ -41,7 +41,7 @@ I redesigned the full website and wrote a [handover document](https://www.ishanm
 
 ## What I'd study next
 
-- When a first-time visitor scans an organisation's website, how quickly can they tell what it does and where to go, and how does navigation structure change that?
+- How quickly can a first-time visitor work out what a company does, and which layout choices change that?
 
 ---
 

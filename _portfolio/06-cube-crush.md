@@ -2,7 +2,7 @@
 title: "Cube Crush: Web puzzle game, built solo"
 excerpt: "People looking to pass a few minutes needed a fun, simple game they could start right away in a browser, with no downloads or sign-ups."
 collection: portfolio
-order: 6
+order: 4
 permalink: /projects/cube-crush/
 ---
 
@@ -28,7 +28,9 @@ I built it in stages and checked my work with automated tests: tests for scoring
 
 ## Outcome
 
-Cube Crush is live at [cubecrush.vercel.app](https://cubecrush.vercel.app). Players roll a cube, crush parasites, earn cosmetic coins and compete on all-time leaderboards. It shows I can build and ship working software, which I'll need when building prototypes for research studies.
+Cube Crush is live at [cubecrush.vercel.app](https://cubecrush.vercel.app). Players roll a cube, crush parasites, earn cosmetic coins and compete on all-time leaderboards. It shows I can build and ship working software.
+
+Building it myself taught me to prototype interactive systems end to end, which I want to use to build study materials and test conditions for user experiments.
 
 ## What I'd study next
 

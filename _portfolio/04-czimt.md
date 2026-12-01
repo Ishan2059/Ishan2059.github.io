@@ -2,7 +2,7 @@
 title: "CZIMT: International student website"
 excerpt: "Applicants abroad who could not visit the campus had to understand practical, vocational programmes, picture daily life and learn how to apply, all from one website."
 collection: portfolio
-order: 4
+order: 5
 permalink: /projects/czimt/
 ---
 
@@ -43,7 +43,7 @@ What I learned: a course name does not tell the whole story. Showing the skills,
 
 ## What I'd study next
 
-- How do applicants who cannot visit a campus build a picture of daily life and costs from a website, and which information do they treat as most credible?
+- Which kinds of content (costs, daily life, step-by-step guides) reduce the uncertainty of applicants who can't visit a campus?
 
 ---
 

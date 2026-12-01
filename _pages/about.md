@@ -15,11 +15,13 @@ Research interests
 ------
 
 1. **Human-AI interaction: trust, over-reliance and safety.** How people, especially young people, come to trust, over-rely on or reject AI systems such as chatbots, AI tutors and decision-support tools, and how design can support healthy, appropriate reliance.
-2. **Digital health and wellbeing in low-resource settings.** How people in the Global South, including Nepal, use technology for health, care and wellbeing when resources and digital literacy are limited, and how to co-design tools with these communities rather than for them.
+2. **Technology and health in low-resource settings.** How people in the Global South, including Nepal, use technology for health, care and wellbeing when resources and digital literacy are limited, and how to co-design tools with these communities rather than for them.
 3. **Human factors of decision support under pressure.** How to design alerts, dashboards and training tools that help people, including non-experts, make the right decision quickly when the stakes are high, without adding to their workload.
+
+See the questions I want to study → [Research](/research/)
 
 Education
 ------
 
-**B.Sc. Computer Science and Information Technology**, AIMS College (Tribhuvan University), Kathmandu, Nepal, 2024.
+**B.Sc. Computer Science and Information Technology**, AIMS College (Tribhuvan University), Kathmandu, Nepal, 2020 – 2024. Aggregate: 78.12% (First Division).
 Coursework: Data Structures, Algorithms, Database Management Systems, Software Engineering, Computer Networks, Operating Systems.
