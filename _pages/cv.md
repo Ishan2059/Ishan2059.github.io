@@ -14,8 +14,8 @@ redirect_from:
 Research interests
 ======
 * **Human-AI interaction:** how people, especially young people, come to trust, over-rely on or reject AI tutors, chatbots and decision-support tools.
-* **Technology use in the Global South:** how people in countries like Nepal use digital tools for education and health, and how to design them with communities.
-* **Human factors of complex systems:** making dashboards, admin tools and decision aids usable for people without technical training.
+* **Technology and health in low-resource settings:** how people in countries like Nepal use digital tools for health, learning and wellbeing when resources and digital literacy are limited, and how to design them with communities.
+* **Human factors of long, high-stakes forms:** how people get through long online applications, visas and payments, often in a second language, and recover when an upload or payment fails.
 
 Education
 ======
@@ -52,6 +52,9 @@ Selected projects
 * **[AHUT]({{ base_path }}/projects/ahut/)**: international student website, Anhui University of Technology
   * Problem: overseas applicants had to understand programmes, full costs and the application process without visiting campus.
   * Reviewed peer university sites, mapped the student journey, and designed programme search, a cost breakdown and a step-by-step application guide.
+* **[NUAA Student Portal]({{ base_path }}/projects/nuaa/)**: application portal for international students, Nanjing University of Aeronautics and Astronautics
+  * Problem: applicants abroad had to get through a long application with strict rules, many documents and a fee, with no one nearby to ask.
+  * Mapped form dependencies from the admission rules, and designed the entry-pathway choice, a six-section form with inline checks, and recovery from failed uploads and payments.
 
 Honors and activities
 ======
